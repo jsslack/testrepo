@@ -2,6 +2,9 @@
 # Changes made here will be ignored. Please use the Hightouch dashboard to create and edit sources and destinations.
 
 sources:
+  PostgreSQL-741da:
+    name: Clone of postgres
+    type: postgres
   rolando-test:
     name: Rolando Test
     type: googlesheets
@@ -17,9 +20,6 @@ sources:
   my-sql:
     name: MySQL
     type: mysql
-  PostgreSQL-741da:
-    name: Clone of postgres
-    type: postgres
   js-test-big-query:
     name: JS Test BigQuery
     type: bigquery
